@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "smartmobs",
+  "version": "${version}",
+  "name": "Smart Mobs",
+  "description": "Smart and dangerous mobs for Minecraft 1.20.1",
+  "authors": ["Player"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.smartmobs.SmartMobsMod"
+    ]
+  },
+  "mixins": [
+    "smartmobs.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
