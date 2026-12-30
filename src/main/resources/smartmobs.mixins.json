@@ -12,7 +12,8 @@
     "WitchEntityMixin",
     "DolphinEntityMixin",
     "ZombieEntityMixin",
-    "EnderDragonEntityMixin"
+    "EnderDragonEntityMixin",
+    "WitherEntityMixin"
   ],
   "injectors": {
     "defaultRequire": 1
