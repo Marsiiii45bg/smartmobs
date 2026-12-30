@@ -4,16 +4,19 @@
   "compatibilityLevel": "JAVA_17",
   "mixins": [
     "MobEntityMixin",
-    "SquidEntityMixin",
     "CreeperEntityMixin",
     "AbstractSkeletonEntityMixin",
     "EndermanEntityMixin",
     "SpiderEntityMixin",
     "WitchEntityMixin",
     "DolphinEntityMixin",
+    "SquidEntityMixin",
     "ZombieEntityMixin",
     "EnderDragonEntityMixin",
-    "WitherEntityMixin"
+    "WitherEntityMixin",
+    "BlazeEntityMixin",
+    "PiglinEntityMixin",
+    "DrownedEntityMixin"
   ],
   "injectors": {
     "defaultRequire": 1
